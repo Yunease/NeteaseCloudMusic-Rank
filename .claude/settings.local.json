@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://bgm.tv/anime/list/938070/collect\")",
+      "Bash(python3 *)",
+      "Bash(python bgm_scraper.py)",
+      "Bash(python *)",
+      "Bash(curl -s \"https://bgm.tv/book/list/yunease/collect\")",
+      "Bash(curl -s \"https://bgm.tv/game/list/938070/collect\")",
+      "Bash(curl -s \"https://music.163.com/#/user/songs/rank?id=336199490\")",
+      "Bash(pip install *)",
+      "Bash(curl -s \"https://music.163.com/api/v1/play/record?uid=336199490&type=0\" -H \"User-Agent: Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/91.0.4472.124 Safari/537.36\")",
+      "Bash(mv *.csv data/)",
+      "Bash(mv *.py scripts/)",
+      "Bash(mv *.md docs/)",
+      "Bash(mv 网易云音乐爬虫工具/*.csv data/)",
+      "Bash(mv 网易云音乐爬虫工具/*.py scripts/)",
+      "Bash(mv 网易云音乐爬虫工具/*.md docs/)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
